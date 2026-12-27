@@ -1,0 +1,130 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "dev.kotrace",
+    "module": "kotrace-okhttp",
+    "version": "0.10.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.3.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 11,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "dev.kotrace",
+          "module": "kotrace",
+          "version": {
+            "requires": "0.10.0"
+          }
+        },
+        {
+          "group": "com.squareup.okhttp3",
+          "module": "okhttp",
+          "version": {
+            "requires": "4.12.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "kotrace-okhttp-0.10.0.jar",
+          "url": "kotrace-okhttp-0.10.0.jar",
+          "size": 22370,
+          "sha512": "ce30e548415d8dd4dfcc1d6b7045e49d64a4579e1e76a55644aeefcbf7ee156d7f901092e2f6d97270470fba2864ec6c1d528533e1e2d23a7128f4b7abd18ca5",
+          "sha256": "a6a9495b56dfac906d6c0cd0e32de3abcbc7532efaac2d2781d0c06f849fb9d3",
+          "sha1": "c9c60999b6997a92cb98f24b22a44964788451f2",
+          "md5": "2e27080d166967573bcc91465fb7db90"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 11,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "dev.kotrace",
+          "module": "kotrace",
+          "version": {
+            "requires": "0.10.0"
+          }
+        },
+        {
+          "group": "com.squareup.okhttp3",
+          "module": "okhttp",
+          "version": {
+            "requires": "4.12.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "kotrace-okhttp-0.10.0.jar",
+          "url": "kotrace-okhttp-0.10.0.jar",
+          "size": 22370,
+          "sha512": "ce30e548415d8dd4dfcc1d6b7045e49d64a4579e1e76a55644aeefcbf7ee156d7f901092e2f6d97270470fba2864ec6c1d528533e1e2d23a7128f4b7abd18ca5",
+          "sha256": "a6a9495b56dfac906d6c0cd0e32de3abcbc7532efaac2d2781d0c06f849fb9d3",
+          "sha1": "c9c60999b6997a92cb98f24b22a44964788451f2",
+          "md5": "2e27080d166967573bcc91465fb7db90"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "kotrace-okhttp-0.10.0-sources.jar",
+          "url": "kotrace-okhttp-0.10.0-sources.jar",
+          "size": 8853,
+          "sha512": "33b46a45d7d9caee068e6973c08ff97e405b7f8ac24c4c59fe48a46b9bb58dcb3f1c9096733724e769c3c61db84088a0862baef01834c8d657dab0e8a41c77db",
+          "sha256": "5d4e314cf2f19a115954278cdb15ad8aa09b16dffa4c58f2fa77ca8f468d045f",
+          "sha1": "4e5436848e65de185cbd9c7bdc2642477e2a0208",
+          "md5": "f4cc39c0f11af5237d0ab4ac991f3299"
+        }
+      ]
+    }
+  ]
+}
