@@ -1,7 +1,7 @@
 # kotrace-maven
 
 A static [Maven repository](https://maven.apache.org/) served over GitHub Pages at
-**`https://maven.kotrace.dev`**. Anonymous pull — no credentials.
+**`https://maven.kotrace.dev`**. Anonymous pull, no credentials.
 
 ## Consume
 
@@ -13,16 +13,28 @@ dependencyResolutionManagement {
     }
 }
 // build.gradle.kts
-implementation("dev.kotrace:kotrace:0.1.0")
-implementation("dev.kotrace:kotrace-okhttp:0.1.0")
+implementation(platform("dev.kotrace:kotrace-bom:<version>"))
+implementation("dev.kotrace:kotrace")
+implementation("dev.kotrace:kotrace-okhttp")       // OkHttp
+implementation("dev.kotrace:kotrace-ktor-client")  // Ktor client
+implementation("dev.kotrace:kotrace-room")         // Android Room
 ```
+
+The [changelog](https://github.com/Kotrace/kotrace/blob/main/CHANGELOG.md) lists the versions, newest first.
 
 ## Contents
 
-| Artifact | Source repo |
+All of them are built from [`Kotrace/kotrace`](https://github.com/Kotrace/kotrace).
+
+| Artifact | For |
 |---|---|
-| `dev.kotrace:kotrace` | [`Kotrace/kotrace`](https://github.com/Kotrace/kotrace) |
-| `dev.kotrace:kotrace-okhttp` | [`Kotrace/kotrace`](https://github.com/Kotrace/kotrace) |
+| `dev.kotrace:kotrace` | the core: JVM, Android and iOS. A Maven build takes `kotrace-jvm` |
+| `dev.kotrace:kotrace-okhttp` | OkHttp, on the JVM and Android |
+| `dev.kotrace:kotrace-ktor-client` | the Ktor client, on the JVM, Android and iOS. A Maven build takes `kotrace-ktor-client-jvm` |
+| `dev.kotrace:kotrace-room` | Android Room |
+| `dev.kotrace:kotrace-bom` | one version for all of the above |
+
+The `-iosarm64` and `-iossimulatorarm64` artifacts are what Gradle picks for iOS; do not depend on them directly.
 
 ## Publish into it
 
