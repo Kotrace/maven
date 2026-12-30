@@ -1,0 +1,226 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "dev.kotrace",
+    "module": "kotrace",
+    "version": "0.11.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.3.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "metadataApiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.10.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "kotrace-metadata-0.11.0.jar",
+          "url": "kotrace-0.11.0.jar",
+          "size": 29711,
+          "sha512": "85e72a6a2475bec677929c63e5737a5ea6a209ca451573ef968bce4ef612cb04e7e796dd45b72d21e1e8bf35173ba0397e86eac61f60081cda11f342edce57b7",
+          "sha256": "62abdb719e9c3d4cf9496b82dedbae32c937b270b91cd35ed297292bd90d92a8",
+          "sha1": "a9a6c35e71cab7a17495f6d3e3d4e5dcc90a93b2",
+          "md5": "bc6508298387a20bfe1e8cbac3b14cc4"
+        }
+      ]
+    },
+    {
+      "name": "metadataSourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "files": [
+        {
+          "name": "kotrace-kotlin-0.11.0-sources.jar",
+          "url": "kotrace-0.11.0-sources.jar",
+          "size": 64608,
+          "sha512": "587ff5aa79e9b2a65be1a28c7288a4e4505b2363e053ec445fda39bd33eb82894657e009c9b241c4768bc35b236a3257af58290bf5597b45826eb725f8a885f4",
+          "sha256": "cc88e1c870480c9f6b860ba18b55246edbd405503ca96f0f3fd3366390cde738",
+          "sha1": "7660b29313c733897fe295e2dba66c5844dc25db",
+          "md5": "014125049d206f609a68f4d8e1f03a39"
+        }
+      ]
+    },
+    {
+      "name": "iosArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotrace-iosarm64/0.11.0/kotrace-iosarm64-0.11.0.module",
+        "group": "dev.kotrace",
+        "module": "kotrace-iosarm64",
+        "version": "0.11.0"
+      }
+    },
+    {
+      "name": "iosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotrace-iosarm64/0.11.0/kotrace-iosarm64-0.11.0.module",
+        "group": "dev.kotrace",
+        "module": "kotrace-iosarm64",
+        "version": "0.11.0"
+      }
+    },
+    {
+      "name": "iosArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotrace-iosarm64/0.11.0/kotrace-iosarm64-0.11.0.module",
+        "group": "dev.kotrace",
+        "module": "kotrace-iosarm64",
+        "version": "0.11.0"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotrace-iossimulatorarm64/0.11.0/kotrace-iossimulatorarm64-0.11.0.module",
+        "group": "dev.kotrace",
+        "module": "kotrace-iossimulatorarm64",
+        "version": "0.11.0"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotrace-iossimulatorarm64/0.11.0/kotrace-iossimulatorarm64-0.11.0.module",
+        "group": "dev.kotrace",
+        "module": "kotrace-iossimulatorarm64",
+        "version": "0.11.0"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotrace-iossimulatorarm64/0.11.0/kotrace-iossimulatorarm64-0.11.0.module",
+        "group": "dev.kotrace",
+        "module": "kotrace-iossimulatorarm64",
+        "version": "0.11.0"
+      }
+    },
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../kotrace-jvm/0.11.0/kotrace-jvm-0.11.0.module",
+        "group": "dev.kotrace",
+        "module": "kotrace-jvm",
+        "version": "0.11.0"
+      }
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../kotrace-jvm/0.11.0/kotrace-jvm-0.11.0.module",
+        "group": "dev.kotrace",
+        "module": "kotrace-jvm",
+        "version": "0.11.0"
+      }
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../kotrace-jvm/0.11.0/kotrace-jvm-0.11.0.module",
+        "group": "dev.kotrace",
+        "module": "kotrace-jvm",
+        "version": "0.11.0"
+      }
+    }
+  ]
+}

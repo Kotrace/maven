@@ -1,0 +1,116 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../kotrace/0.11.0/kotrace-0.11.0.module",
+    "group": "dev.kotrace",
+    "module": "kotrace",
+    "version": "0.11.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.3.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.10.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "kotrace-jvm-0.11.0.jar",
+          "url": "kotrace-jvm-0.11.0.jar",
+          "size": 178430,
+          "sha512": "23d919d107a417addbcf80a25a73c2c39a1bf9d778c5fec2905a56fd62b928fbe04944e53464e8988d68c5efc6e9741eaf66a80060ff4f27e6a23b9e1554fbf8",
+          "sha256": "d66f6ddc9683dfd16dbf057c020defa9e0babb2325cd73c564c06431a073edea",
+          "sha1": "2c9188421bd8a56be161fec3b760b84ef66f2be0",
+          "md5": "a60b0c7da4c2be0c8efc866f01955039"
+        }
+      ]
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.10.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "kotrace-jvm-0.11.0.jar",
+          "url": "kotrace-jvm-0.11.0.jar",
+          "size": 178430,
+          "sha512": "23d919d107a417addbcf80a25a73c2c39a1bf9d778c5fec2905a56fd62b928fbe04944e53464e8988d68c5efc6e9741eaf66a80060ff4f27e6a23b9e1554fbf8",
+          "sha256": "d66f6ddc9683dfd16dbf057c020defa9e0babb2325cd73c564c06431a073edea",
+          "sha1": "2c9188421bd8a56be161fec3b760b84ef66f2be0",
+          "md5": "a60b0c7da4c2be0c8efc866f01955039"
+        }
+      ]
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "files": [
+        {
+          "name": "kotrace-jvm-0.11.0-sources.jar",
+          "url": "kotrace-jvm-0.11.0-sources.jar",
+          "size": 70288,
+          "sha512": "7b0840f9c5f9972e8950954c4b29634151d352c59ce4d6ab7f573dd9d1d9e3288b15d0b957bd9f53d87faadbd6baf6932e2989508b7fdcae98f1765bd70a6285",
+          "sha256": "6c46478a7caed1c4e1047e62157c779234f773343824e6ba53021f7972f8e325",
+          "sha1": "c7864e2095e7e45555364fc15c85c756a7bc2c1e",
+          "md5": "35b8126acba4ca4a5fc4f9df2debcd70"
+        }
+      ]
+    }
+  ]
+}

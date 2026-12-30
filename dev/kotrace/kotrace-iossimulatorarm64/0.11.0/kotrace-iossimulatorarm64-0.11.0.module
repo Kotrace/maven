@@ -1,0 +1,116 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../kotrace/0.11.0/kotrace-0.11.0.module",
+    "group": "dev.kotrace",
+    "module": "kotrace",
+    "version": "0.11.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.3.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "iosSimulatorArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.10.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "kotrace-iosSimulatorArm64Main-0.11.0.klib",
+          "url": "kotrace-iossimulatorarm64-0.11.0.klib",
+          "size": 185782,
+          "sha512": "17a4de9d9555b5c0505d825d73c77f1141f04fe58274e61dce5939f25dbf24be5aad8641426b4deb7000d645543aec7f92cdd62a2c54e34bf43b2624c832fc2c",
+          "sha256": "c1a24ae4346dce5b5b0ab4128a5c47039b3dad2beddf6b9068d5d06d630e6a05",
+          "sha1": "88574e31d5b52da7a2102124a7ee7f3ec6a37656",
+          "md5": "a1f61571c69aea001bd3d64cef9cabc9"
+        }
+      ]
+    },
+    {
+      "name": "iosSimulatorArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "files": [
+        {
+          "name": "kotrace-iossimulatorarm64-0.11.0-sources.jar",
+          "url": "kotrace-iossimulatorarm64-0.11.0-sources.jar",
+          "size": 64608,
+          "sha512": "587ff5aa79e9b2a65be1a28c7288a4e4505b2363e053ec445fda39bd33eb82894657e009c9b241c4768bc35b236a3257af58290bf5597b45826eb725f8a885f4",
+          "sha256": "cc88e1c870480c9f6b860ba18b55246edbd405503ca96f0f3fd3366390cde738",
+          "sha1": "7660b29313c733897fe295e2dba66c5844dc25db",
+          "md5": "014125049d206f609a68f4d8e1f03a39"
+        }
+      ]
+    },
+    {
+      "name": "iosSimulatorArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.10.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "kotrace-iossimulatorarm64-0.11.0-metadata.jar",
+          "url": "kotrace-iossimulatorarm64-0.11.0-metadata.jar",
+          "size": 5760,
+          "sha512": "23ba55fc52705b1c555ad0d3d8e3a19c69e03d809897bf9112e6f5d7de8ccbcbac4ccefe3a80c69c5db9c3725a659f3b4774ff3cded3d995daf4934e72c63215",
+          "sha256": "a8cc0b7acae7cbe9f6f70db4c72d84c43601e7af0a272351c3f6ed97edea3baf",
+          "sha1": "bd06a86ede2c204a37b778dbf894dbbaf63ccb16",
+          "md5": "d54ce5da3dc398ebb1b95cce4dc1f1a3"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../kotrace-ktor-client/0.11.0/kotrace-ktor-client-0.11.0.module",
+    "group": "dev.kotrace",
+    "module": "kotrace-ktor-client",
+    "version": "0.11.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.3.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "dev.kotrace",
+          "module": "kotrace",
+          "version": {
+            "requires": "0.11.0"
+          }
+        },
+        {
+          "group": "io.ktor",
+          "module": "ktor-client-core",
+          "version": {
+            "requires": "3.2.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "kotrace-ktor-client-jvm-0.11.0.jar",
+          "url": "kotrace-ktor-client-jvm-0.11.0.jar",
+          "size": 26930,
+          "sha512": "b824a6cbfbe8af4109c0f696215f1d3e095f11b64471e53dd39ba6a5d447c37944ef0e90277aa8595bdcfbfb053b56f0323bb28f31622ed938038f87744454ae",
+          "sha256": "6c96dc0b4995ec2201e6ec11f0bc05d2327858fc48ec6726ae57337f24879ffd",
+          "sha1": "9bbab497c09959b72bbf9a855f6ddd5c0bfffda7",
+          "md5": "5a22c6f4e6cba4be3bf00ec89dd4f716"
+        }
+      ]
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "dev.kotrace",
+          "module": "kotrace",
+          "version": {
+            "requires": "0.11.0"
+          }
+        },
+        {
+          "group": "io.ktor",
+          "module": "ktor-client-core",
+          "version": {
+            "requires": "3.2.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "kotrace-ktor-client-jvm-0.11.0.jar",
+          "url": "kotrace-ktor-client-jvm-0.11.0.jar",
+          "size": 26930,
+          "sha512": "b824a6cbfbe8af4109c0f696215f1d3e095f11b64471e53dd39ba6a5d447c37944ef0e90277aa8595bdcfbfb053b56f0323bb28f31622ed938038f87744454ae",
+          "sha256": "6c96dc0b4995ec2201e6ec11f0bc05d2327858fc48ec6726ae57337f24879ffd",
+          "sha1": "9bbab497c09959b72bbf9a855f6ddd5c0bfffda7",
+          "md5": "5a22c6f4e6cba4be3bf00ec89dd4f716"
+        }
+      ]
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "files": [
+        {
+          "name": "kotrace-ktor-client-jvm-0.11.0-sources.jar",
+          "url": "kotrace-ktor-client-jvm-0.11.0-sources.jar",
+          "size": 5892,
+          "sha512": "e5f67744799dc5f117840f12afe0806604ce94632001505397b4281f2e3557360d4152cdde4d10a94b5b7a6621b97aa33684658f660e8f2d69f28d523fbbdfff",
+          "sha256": "aced552ba1a26e2b4057c5fef342ea5373695802260e16eeeaddedbe24e43915",
+          "sha1": "8bc603a298710f742785583cf63cfb3f507c7dc2",
+          "md5": "34e8c707ee164b29d160251501a1fc7b"
+        }
+      ]
+    }
+  ]
+}

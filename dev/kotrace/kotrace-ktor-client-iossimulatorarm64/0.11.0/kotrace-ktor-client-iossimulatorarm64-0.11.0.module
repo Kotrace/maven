@@ -1,0 +1,130 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../kotrace-ktor-client/0.11.0/kotrace-ktor-client-0.11.0.module",
+    "group": "dev.kotrace",
+    "module": "kotrace-ktor-client",
+    "version": "0.11.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.3.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "iosSimulatorArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "dev.kotrace",
+          "module": "kotrace",
+          "version": {
+            "requires": "0.11.0"
+          }
+        },
+        {
+          "group": "io.ktor",
+          "module": "ktor-client-core",
+          "version": {
+            "requires": "3.2.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "kotrace-ktor-client-iosSimulatorArm64Main-0.11.0.klib",
+          "url": "kotrace-ktor-client-iossimulatorarm64-0.11.0.klib",
+          "size": 20076,
+          "sha512": "1722f2732f7479f8e929bf40fcca75e3ea219dfa55308512a2cd2780c41415aef6706c38480679352dd337c693f1b42a0e06d9072df2476b3bd1c30ea48e7153",
+          "sha256": "fbb3a58bdb9aef4dab84cbf68a46b9c37dd18bbb76e22fdb9dcbc0efa438470c",
+          "sha1": "f7e7a11ac08bfaff9c2e6dfd758db7074c3807f3",
+          "md5": "8847815b7ce0f3105af6f590a86463fc"
+        }
+      ]
+    },
+    {
+      "name": "iosSimulatorArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "files": [
+        {
+          "name": "kotrace-ktor-client-iossimulatorarm64-0.11.0-sources.jar",
+          "url": "kotrace-ktor-client-iossimulatorarm64-0.11.0-sources.jar",
+          "size": 5892,
+          "sha512": "e5f67744799dc5f117840f12afe0806604ce94632001505397b4281f2e3557360d4152cdde4d10a94b5b7a6621b97aa33684658f660e8f2d69f28d523fbbdfff",
+          "sha256": "aced552ba1a26e2b4057c5fef342ea5373695802260e16eeeaddedbe24e43915",
+          "sha1": "8bc603a298710f742785583cf63cfb3f507c7dc2",
+          "md5": "34e8c707ee164b29d160251501a1fc7b"
+        }
+      ]
+    },
+    {
+      "name": "iosSimulatorArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "dev.kotrace",
+          "module": "kotrace",
+          "version": {
+            "requires": "0.11.0"
+          }
+        },
+        {
+          "group": "io.ktor",
+          "module": "ktor-client-core",
+          "version": {
+            "requires": "3.2.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "kotrace-ktor-client-iossimulatorarm64-0.11.0-metadata.jar",
+          "url": "kotrace-ktor-client-iossimulatorarm64-0.11.0-metadata.jar",
+          "size": 261,
+          "sha512": "1487e5a20c9e4d74f298e07c42e96a61be11b7a768c3fbc199ee138cd68e1fc2267d1cfe3f11f288acc05df755315344d052cc5f6f751f126ab4fe1caa5125ea",
+          "sha256": "c6deada2fac53b8ea6523dbda77597b128006674616f140f04df23264c6d1aa3",
+          "sha1": "2ad14aed781c4a73ed4dbb421966d408a0a06686",
+          "md5": "f43436d6bec321290f6af228ad602604"
+        }
+      ]
+    }
+  ]
+}

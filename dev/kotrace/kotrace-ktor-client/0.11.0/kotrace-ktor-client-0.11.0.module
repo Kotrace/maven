@@ -1,0 +1,233 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "dev.kotrace",
+    "module": "kotrace-ktor-client",
+    "version": "0.11.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.3.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "metadataApiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "dependencies": [
+        {
+          "group": "dev.kotrace",
+          "module": "kotrace",
+          "version": {
+            "requires": "0.11.0"
+          }
+        },
+        {
+          "group": "io.ktor",
+          "module": "ktor-client-core",
+          "version": {
+            "requires": "3.2.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "kotrace-ktor-client-metadata-0.11.0.jar",
+          "url": "kotrace-ktor-client-0.11.0.jar",
+          "size": 4011,
+          "sha512": "9a8b92602ad4d4755f07dcfe64894de374f0604801ba69b529ff5d5cef4e94b2d65be06cc7f10bc9e305c0317eaa9953c3ac65cdc954ff80e1b1d4a30f9c5a69",
+          "sha256": "7085f64b24b8c855b1bd99f024f3e730ba92c90a21465b9ca095ac18b8e06f87",
+          "sha1": "c36507cce058d508421a1d4659f2f063666fe299",
+          "md5": "cdde8ef126257b071afaf52fcfa4b5ae"
+        }
+      ]
+    },
+    {
+      "name": "metadataSourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "files": [
+        {
+          "name": "kotrace-ktor-client-kotlin-0.11.0-sources.jar",
+          "url": "kotrace-ktor-client-0.11.0-sources.jar",
+          "size": 5892,
+          "sha512": "e5f67744799dc5f117840f12afe0806604ce94632001505397b4281f2e3557360d4152cdde4d10a94b5b7a6621b97aa33684658f660e8f2d69f28d523fbbdfff",
+          "sha256": "aced552ba1a26e2b4057c5fef342ea5373695802260e16eeeaddedbe24e43915",
+          "sha1": "8bc603a298710f742785583cf63cfb3f507c7dc2",
+          "md5": "34e8c707ee164b29d160251501a1fc7b"
+        }
+      ]
+    },
+    {
+      "name": "iosArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotrace-ktor-client-iosarm64/0.11.0/kotrace-ktor-client-iosarm64-0.11.0.module",
+        "group": "dev.kotrace",
+        "module": "kotrace-ktor-client-iosarm64",
+        "version": "0.11.0"
+      }
+    },
+    {
+      "name": "iosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotrace-ktor-client-iosarm64/0.11.0/kotrace-ktor-client-iosarm64-0.11.0.module",
+        "group": "dev.kotrace",
+        "module": "kotrace-ktor-client-iosarm64",
+        "version": "0.11.0"
+      }
+    },
+    {
+      "name": "iosArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotrace-ktor-client-iosarm64/0.11.0/kotrace-ktor-client-iosarm64-0.11.0.module",
+        "group": "dev.kotrace",
+        "module": "kotrace-ktor-client-iosarm64",
+        "version": "0.11.0"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotrace-ktor-client-iossimulatorarm64/0.11.0/kotrace-ktor-client-iossimulatorarm64-0.11.0.module",
+        "group": "dev.kotrace",
+        "module": "kotrace-ktor-client-iossimulatorarm64",
+        "version": "0.11.0"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotrace-ktor-client-iossimulatorarm64/0.11.0/kotrace-ktor-client-iossimulatorarm64-0.11.0.module",
+        "group": "dev.kotrace",
+        "module": "kotrace-ktor-client-iossimulatorarm64",
+        "version": "0.11.0"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../kotrace-ktor-client-iossimulatorarm64/0.11.0/kotrace-ktor-client-iossimulatorarm64-0.11.0.module",
+        "group": "dev.kotrace",
+        "module": "kotrace-ktor-client-iossimulatorarm64",
+        "version": "0.11.0"
+      }
+    },
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../kotrace-ktor-client-jvm/0.11.0/kotrace-ktor-client-jvm-0.11.0.module",
+        "group": "dev.kotrace",
+        "module": "kotrace-ktor-client-jvm",
+        "version": "0.11.0"
+      }
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../kotrace-ktor-client-jvm/0.11.0/kotrace-ktor-client-jvm-0.11.0.module",
+        "group": "dev.kotrace",
+        "module": "kotrace-ktor-client-jvm",
+        "version": "0.11.0"
+      }
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../kotrace-ktor-client-jvm/0.11.0/kotrace-ktor-client-jvm-0.11.0.module",
+        "group": "dev.kotrace",
+        "module": "kotrace-ktor-client-jvm",
+        "version": "0.11.0"
+      }
+    }
+  ]
+}
